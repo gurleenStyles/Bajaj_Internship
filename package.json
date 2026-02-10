@@ -1,0 +1,22 @@
+{
+  "name": "bajaj-api",
+  "version": "1.0.0",
+  "description": "REST API with Fibonacci, Prime, LCM, HCF, and AI functionality",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "test": "node src/index.js"
+  },
+  "keywords": ["api", "rest", "fibonacci", "prime", "ai"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "dotenv": "^16.3.1",
+    "axios": "^1.6.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
